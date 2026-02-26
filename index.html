@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Task Manager">
+        <h1 class="title">Task Manager</h1>
+
+        <p class="counter" id="taskCounter">Total Tasks: 0</p>
+
+        <div class="controls">
+          <label class="sr-only" for="taskInput">Task</label>
+          <input id="taskInput" type="text" placeholder="Term" autocomplete="off" />
+
+          <button id="addBtn" type="button" class="btn btn-add">Add Task</button>
+        </div>
+
+        <ul id="taskList" class="list" aria-label="Tasks"></ul>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
